@@ -1,0 +1,6 @@
+{
+  "name": "APIN OFFICIAL SC BOT CREATOR",
+  "description": "Premium WhatsApp bot script generator containing custom features, multi-base compiler, and advanced admin manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
